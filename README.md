@@ -15,7 +15,7 @@ The full game client, version 1.0.1.155, split into 7-Zip files.
 1. Download only [Install.bat](https://github.com/armangido/cookedpc/releases/download/v155/Install.bat).
 2. Double-click it. If Windows warns about an unknown publisher, click **More info > Run anyway**.
 3. Press Enter to use the folder it suggests, or type another one. It finds a disk with enough space by itself. If you already have the game, type its folder instead.
-4. Type **Y** if you want the game in English.
+4. Press Enter for English, or type **N** for Chinese.
 5. Wait until it says **Done**, then start the game with the **Ni Zhan** shortcut on your desktop, or type `Ni Zhan` in Windows search.
 
 It downloads about 59 GB, checks every file and unpacks it for you. You need Windows 10 or newer and about 110 GB of free space.
@@ -24,8 +24,8 @@ It downloads about 59 GB, checks every file and unpacks it for you. You need Win
 
 ## English with automatic updates
 
-- **New install:** type **Y** when `Install.bat` asks about English.
-- **You already have the game:** download [Install.bat](https://github.com/armangido/cookedpc/releases/download/v155/Install.bat) again, run it, enter your game folder and choose **1**. It does not download the game again.
+- **New install:** press Enter when `Install.bat` asks about English.
+- **You already have the game:** download [Install.bat](https://github.com/armangido/cookedpc/releases/download/v155/Install.bat) again, run it, type your game folder and press Enter for **1** (English). It does not download the game again.
 
 After that, always start the game with the **Ni Zhan** shortcut. It gets new translations first and then opens the game. If you start `TCLS\Client.exe` yourself, the game works but does not get new translations.
 
