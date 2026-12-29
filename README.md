@@ -14,7 +14,7 @@ The full game client, version 1.0.1.155, split into 7-Zip files.
 
 1. Download only [Install.bat](https://github.com/armangido/cookedpc/releases/download/v155/Install.bat).
 2. Double-click it. If Windows warns about an unknown publisher, click **More info > Run anyway**.
-3. Choose an install folder, or press Enter for `D:\NiZhan`.
+3. Press Enter to use the folder it suggests, or type another one. It finds a disk with enough space by itself. If you already have the game, type its folder instead.
 4. Type **Y** if you want the game in English.
 5. Wait until it says **Done**, then start the game with the **Ni Zhan** shortcut on your desktop, or type `Ni Zhan` in Windows search.
 
